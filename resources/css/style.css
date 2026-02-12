@@ -1,0 +1,154 @@
+/* GLOBAL */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f9fafb;
+    color: #333;
+    margin: 0;
+    padding-top: 70px; /* navbar fixed */
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #1B5E20;
+}
+
+.navbar-brand {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.nav-link {
+    color: #ffffff !important;
+    font-size: 14px;
+}
+
+/* MAIN */
+.main-content {
+    padding: 24px 16px;
+}
+
+/* HERO */
+.hero-title {
+    font-size: 26px;
+    font-weight: 600;
+}
+
+.hero-text {
+    color: #6c757d;
+    margin-top: 12px;
+    font-size: 15px;
+}
+
+.btn-main {
+    background-color: #1B5E20;
+    color: #fff;
+    border-radius: 8px;
+    padding: 12px 20px;
+    border: none;
+}
+
+.btn-main:hover {
+    background-color: #174d1b;
+}
+
+/* IMAGE */
+.hero-img {
+    width: 100%;
+    border-radius: 16px;
+    margin-top: 24px;
+}
+
+/* FOOTER */
+.footer {
+    margin-top: 60px;
+    padding: 24px 0;
+    background: #ffffff;
+    color: #6c757d;
+    font-size: 13px;
+}
+
+/* DESKTOP IMPROVEMENT */
+@media (min-width: 768px) {
+    .main-content {
+        padding: 60px 0;
+    }
+
+    .hero-title {
+        font-size: 40px;
+    }
+
+    .hero-text {
+        font-size: 16px;
+    }
+
+    .hero-img {
+        margin-top: 0;
+    }
+}
+/* EDUKASI CARD */
+.edu-section {
+    margin-top: 40px;
+}
+
+.edu-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.edu-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 18px;
+    margin-bottom: 16px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease;
+}
+
+.edu-card:hover {
+    transform: translateY(-3px);
+}
+
+.edu-badge {
+    display: inline-block;
+    font-size: 12px;
+    color: #1B5E20;
+    background: #e8f5e9;
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+.edu-card h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.edu-card p {
+    font-size: 14px;
+    color: #6c757d;
+    margin-bottom: 12px;
+}
+
+.edu-link {
+    font-size: 14px;
+    color: #1B5E20;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.edu-link:hover {
+    text-decoration: underline;
+}
+
+/* DESKTOP */
+@media (min-width: 768px) {
+    .edu-title {
+        font-size: 24px;
+    }
+
+    .edu-card h3 {
+        font-size: 18px;
+    }
+}
